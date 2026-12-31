@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faf7f1">
+  <meta name="description" content="Shop Craft By Meshaa dresses, linen co-ords, shirts, tailoring and adornments. Prices in LKR with islandwide delivery.">
+  <title>The Collection — Craft By Meshaa</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="shop">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero-compact">
+      <div class="container-wide">
+        <div>
+          <p class="breadcrumb-inline"><a href="index.html">Home</a> &nbsp;/&nbsp; Shop</p>
+          <span class="eyebrow">The Complete Edit</span>
+          <h1 class="serif-title" id="shop-heading-title">The Collection</h1>
+        </div>
+        <p>Small-batch silhouettes in natural linen, silk-touch satins, organic poplin, and evening weaves. Priced in Sri Lankan Rupees, delivered across the island.</p>
+      </div>
+    </section>
+
+    <div class="shop-category-strip">
+      <div class="container-wide">
+        <div class="shop-category-pills" id="shop-category-pills" aria-label="Product categories"></div>
+      </div>
+    </div>
+
+    <div id="shop-controls" class="container-wide">
+      <div class="shop-toolbar-mobile">
+        <button type="button" class="mobile-filter-btn" id="mobile-filter-toggle" aria-expanded="false" aria-controls="shop-filters">Show filters</button>
+        <button type="button" class="text-underline-btn" data-clear-shop>Clear all</button>
+      </div>
+
+      <div class="shop-layout">
+        <aside class="shop-filters" id="shop-filters" aria-label="Filter products">
+          <div class="filter-block">
+            <h3>Search pieces</h3>
+            <div class="filter-search-wrap">
+              <label for="shop-search-input" class="sr-only">Search products</label>
+              <input type="search" id="shop-search-input" placeholder="Linen, satin, gown…" autocomplete="off">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <h3>Maximum price</h3>
+            <div class="price-range-row"><span>Price</span><strong id="price-range-output">LKR 70,000</strong></div>
+            <label for="price-range" class="sr-only">Maximum price in LKR</label>
+            <input type="range" id="price-range" min="10000" max="70000" step="1000" value="70000">
+            <div class="price-range-row"><span>LKR 10,000</span><span>LKR 70,000</span></div>
+          </div>
+
+          <div class="filter-block">
+            <h3>Colour family</h3>
+            <div class="shop-color-filters" id="shop-color-filters"></div>
+          </div>
+
+          <div class="filter-block">
+            <h3>Atelier service</h3>
+            <p class="filter-note">Every order is quality-checked and wrapped in our signature tissue and reusable cotton garment cover. First size exchange is complimentary.</p>
+            <button type="button" class="text-underline-btn" data-clear-shop>Clear all filters</button>
+          </div>
+        </aside>
+
+        <div class="shop-results">
+          <div class="shop-results-bar">
+            <span class="shop-result-count" id="shop-result-count" aria-live="polite">20 pieces</span>
+            <div class="sort-control">
+              <label for="shop-sort-select">Sort by</label>
+              <select id="shop-sort-select">
+                <option value="featured">Featured</option>
+                <option value="newest">Newest first</option>
+                <option value="bestsellers">Best sellers</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+          <div class="shop-active-chips" id="shop-active-chips" hidden></div>
+          <div class="product-grid shop-grid three-col" id="shop-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="shop-editorial-strip">
+      <div class="container-wide">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 6h11v11H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+        <p>Complimentary islandwide delivery on orders over LKR 35,000. Wrapped with care, ready to gift.</p>
+        <a href="contact.html" class="text-arrow-link">Need sizing help? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="global-overlays"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

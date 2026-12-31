@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faf7f1">
+  <meta name="description" content="Complete your Craft By Meshaa order.">
+  <title>Checkout — Craft By Meshaa</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="checkout">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <div id="checkout-root">
+      <section class="page-hero-compact">
+        <div class="container-wide">
+          <div>
+            <p class="breadcrumb-inline"><a href="index.html">Home</a> &nbsp;/&nbsp; Your Bag &nbsp;/&nbsp; Checkout</p>
+            <span class="eyebrow">Almost Yours</span>
+            <h1 class="serif-title">Checkout</h1>
+          </div>
+          <p>This is a demonstration checkout—no payment is charged and no card details are requested. Cash on Delivery and Bank Transfer orders are confirmed locally.</p>
+        </div>
+      </section>
+
+      <div id="checkout-form-wrap">
+        <div class="checkout-layout container-wide">
+          <form id="checkout-form" class="checkout-form-card">
+            <div class="checkout-section-block">
+              <h2>01 · Contact details</h2>
+              <div class="form-row-2">
+                <div class="field-group"><label for="chk-name">Full name</label><input id="chk-name" name="fullName" type="text" autocomplete="name" required placeholder="Your full name"></div>
+                <div class="field-group"><label for="chk-email">Email address</label><input id="chk-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+              </div>
+              <div class="field-group"><label for="chk-phone">Mobile number</label><input id="chk-phone" name="phone" type="tel" autocomplete="tel" pattern="\+?[0-9]{9,12}" required placeholder="+94771234567"></div>
+            </div>
+
+            <div class="checkout-section-block">
+              <h2>02 · Delivery address</h2>
+              <div class="field-group"><label for="chk-address">Street address</label><input id="chk-address" name="address" type="text" autocomplete="street-address" required placeholder="House number and street"></div>
+              <div class="form-row-2">
+                <div class="field-group">
+                  <label for="chk-city">City / District</label>
+                  <select id="chk-city" name="city" required>
+                    <option value="Colombo">Colombo</option><option value="Kandy">Kandy</option><option value="Galle">Galle</option><option value="Negombo">Negombo</option><option value="Kurunegala">Kurunegala</option><option value="Jaffna">Jaffna</option><option value="Other">Other islandwide</option>
+                  </select>
+                </div>
+                <div class="field-group"><label for="chk-postal">Postal code</label><input id="chk-postal" name="postal" inputmode="numeric" pattern="[0-9]{5}" placeholder="00100"></div>
+              </div>
+              <div class="field-group"><label for="chk-notes">Atelier note (optional)</label><textarea id="chk-notes" name="notes" placeholder="Gift note, preferred delivery time, or length notes"></textarea></div>
+            </div>
+
+            <div class="checkout-section-block">
+              <h2>03 · Delivery method</h2>
+              <div class="choice-cards">
+                <label class="choice-card"><input type="radio" name="deliveryMethod" value="Standard" checked><span class="choice-card-body"><strong>Standard · 2–4 business days</strong><span>LKR 650 · Free over LKR 35,000</span></span></label>
+                <label class="choice-card"><input type="radio" name="deliveryMethod" value="Express"><span class="choice-card-body"><strong>Express · Priority dispatch</strong><span>LKR 1,500 · Colombo &amp; suburbs</span></span></label>
+              </div>
+            </div>
+
+            <div class="checkout-section-block">
+              <h2>04 · Payment method</h2>
+              <div class="choice-cards">
+                <label class="choice-card"><input type="radio" name="paymentMethod" value="Cash on Delivery" checked><span class="choice-card-body"><strong>Cash on Delivery</strong><span>Pay when your parcel arrives</span></span></label>
+                <label class="choice-card"><input type="radio" name="paymentMethod" value="Bank Transfer"><span class="choice-card-body"><strong>Bank Transfer</strong><span>Receive account details to confirm</span></span></label>
+              </div>
+              <div class="bank-box" id="bank-transfer-details" hidden><span>Bank details will appear after placing your order</span><p>Your order reference will be included with your confirmation. Please use it as your transfer reference.</p></div>
+            </div>
+
+            <label class="terms-check" for="checkout-terms"><input type="checkbox" id="checkout-terms" required><span>I confirm my delivery details and understand the 14-day unworn returns and exchange policy.</span></label>
+            <button type="submit" class="btn btn-dark btn-full" id="place-order-btn"><span>Place Order</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+            <p id="checkout-feedback" class="form-feedback" aria-live="polite"></p>
+          </form>
+
+          <aside class="checkout-summary-card" aria-label="Order summary">
+            <h2>Your Bag</h2>
+            <div id="checkout-summary-items"></div>
+            <div class="summary-totals">
+              <div><span>Subtotal</span><span id="summary-subtotal">LKR 0</span></div>
+              <div id="summary-discount-row" hidden><span>Promo offer</span><span id="summary-discount">−LKR 0</span></div>
+              <div><span>Delivery</span><span id="summary-shipping">LKR 650</span></div>
+              <div class="summary-grand"><span>Total</span><strong id="summary-total">LKR 0</strong></div>
+            </div>
+            <div class="checkout-promo">
+              <label for="checkout-promo-input" class="eyebrow" style="margin-bottom:8px;">Promo code</label>
+              <div class="input-action-row">
+                <input type="text" id="checkout-promo-input" placeholder="Try MESHA10" aria-label="Promo code">
+                <button type="button" class="text-button" id="checkout-promo-btn">Apply</button>
+              </div>
+              <p id="checkout-promo-feedback" class="field-note" aria-live="polite">Complimentary standard shipping over LKR 35,000.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div id="checkout-empty" class="container-narrow" hidden>
+        <div class="cart-empty">
+          <h2 class="serif-title">Your bag is empty.</h2>
+          <p>Add your favourite pieces before heading to checkout.</p>
+          <a href="shop.html" class="btn btn-dark">Explore the collection</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <div id="global-overlays"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
